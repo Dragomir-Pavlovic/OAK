@@ -1,0 +1,16 @@
+# Build files
+build/
+*.o
+*.elf
+*.iso
+
+# Generated ISO directory
+iso/
+
+# Temporary files
+*.tmp
+*~
+
+# Editors
+.vscode/
+.idea/
